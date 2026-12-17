@@ -21,7 +21,10 @@ var PAGES = {
   'light.html': 'Dark Luxury, light',
   'modern-classic.html': 'Modern Classic',
   'contemporary.html': 'Contemporary',
-  'gallery.html': 'Gallery'
+  'gallery.html': 'Gallery',
+  'combined.html': 'Combined homepage',
+  'academy.html': 'Academy page',
+  'academy-combined.html': 'Academy page, combined style'
 };
 var PAGE_ORDER = Object.keys(PAGES);
 function pageUrl(pg) { return pg === 'index.html' ? './' : pg.replace(/\.html$/, ''); }
