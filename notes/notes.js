@@ -23,6 +23,7 @@ var PAGES = {
   'contemporary.html': 'Contemporary',
   'gallery.html': 'Gallery',
   'combined.html': 'Combined homepage',
+  'combined-navy.html': 'Combined homepage, navy',
   'academy.html': 'Academy page',
   'academy-combined.html': 'Academy page, combined style'
 };
