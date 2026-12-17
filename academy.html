@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The GB Academy · Barbering courses in Cardiff · Gents of Brooklyn</title>
+<meta name="description" content="Academy page concept for Gents of Brooklyn: the GB Academy, barbering courses in Cardiff city centre.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poiret+One&amp;family=Jost:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B0717;--cream:#F4EFE4;--gold:#C8A45A;--gold-lt:#E3C98B;--gold-dk:#6B4F17;--navy:#17043B;--mute:#B9B2CB;--pad:clamp(20px,5vw,80px)}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Jost',sans-serif;font-weight:300;color:#EDE8DC;background:var(--ink)}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--gold)}
+.light a:hover{color:#8F6D28}
+img{display:block;max-width:100%}
+.dark{background:var(--ink);color:#EDE8DC}
+.light{background:var(--cream);color:var(--navy)}
+.deco{font-family:'Poiret One',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:0.1em}
+.eyebrow{display:flex;align-items:center;gap:16px;font-size:12px;font-weight:400;letter-spacing:0.36em;text-transform:uppercase;color:var(--gold)}
+.light .eyebrow{color:#7A5C1E}
+.eyebrow i{display:block;width:56px;height:1px;background:var(--gold)}
+.light .eyebrow i{background:#B8935A}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:18px 40px;font-size:12px;font-weight:400;letter-spacing:0.36em;text-transform:uppercase}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:var(--gold-lt);color:var(--ink)}
+.btn-line{border:1px solid var(--gold);color:var(--gold-lt)}
+.light .btn-line{border-color:#B8935A;color:var(--navy)}
+.light .btn-ink{background:var(--navy);color:var(--cream)}
+.light .btn-ink:hover{background:#2A1560;color:var(--cream)}
+.sec{padding:clamp(88px,9vw,140px) var(--pad)}
+.rule{border-top:1px solid rgba(200,164,90,0.5)}
+.light .rule{border-top-color:rgba(184,147,90,0.75)}
+h1,h2,h3{margin:0}
+p{margin:0}
+
+/* nav */
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;padding:30px var(--pad);font-size:12px;letter-spacing:0.32em;text-transform:uppercase}
+.nav .links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 40px}
+.nav .links a{padding:14px 0}
+.nav .here{color:var(--gold-lt);border-bottom:1px solid var(--gold)}
+.nav .book{padding:14px 22px !important;border:1px solid var(--gold);color:var(--gold-lt)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px 64px;align-items:end;padding:32px var(--pad) 64px}
+.hero h1{font-size:clamp(52px,8.4vw,128px);line-height:0.98}
+.hero h1 span{color:var(--gold-lt)}
+.hero .lede{max-width:460px;font-size:19px;line-height:1.75;color:var(--mute)}
+.hero .plate{display:flex;gap:20px;align-items:stretch}
+.hero .plate img{flex:1 1 auto;min-width:0;width:100%;height:clamp(420px,52vw,720px);object-fit:cover;filter:brightness(0.74) saturate(0.55) contrast(1.1)}
+.vlabel{writing-mode:vertical-rl;font-size:12px;letter-spacing:0.4em;text-transform:uppercase;color:var(--mute)}
+.facts{margin:0 var(--pad);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(200,164,90,0.5);border-bottom:1px solid rgba(200,164,90,0.5)}
+.facts div{padding:28px 24px 30px 0;display:flex;flex-direction:column;gap:8px}
+.facts div+div{padding-left:24px;border-left:1px solid rgba(200,164,90,0.3)}
+.facts b{font-family:'Poiret One',sans-serif;font-weight:400;font-size:clamp(34px,3.6vw,52px);line-height:1;letter-spacing:0.06em;color:var(--gold-lt)}
+.facts span{font-size:12px;letter-spacing:0.3em;text-transform:uppercase;color:var(--mute);line-height:1.6}
+
+/* two routes */
+.routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+.route{padding:clamp(40px,4vw,64px) clamp(0px,3vw,48px) clamp(40px,4vw,64px) 0;display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.route+.route{padding-left:clamp(24px,4vw,64px);border-left:1px solid rgba(184,147,90,0.75)}
+.route .num{font-size:12px;letter-spacing:0.36em;text-transform:uppercase;color:#7A5C1E}
+.route h3{font-size:clamp(30px,3vw,44px);line-height:1.1}
+.route p{max-width:440px;font-size:18px;line-height:1.75;color:#4A3F66}
+
+/* NVQ */
+.nvq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px clamp(40px,6vw,96px);align-items:start}
+.nvq figure{margin:0;position:sticky;top:24px}
+.nvq figure img{width:100%;aspect-ratio:9/10;object-fit:cover;filter:brightness(0.8) saturate(0.6) contrast(1.08)}
+.nvq figcaption{padding-top:14px;display:flex;justify-content:space-between;gap:16px;font-size:12px;letter-spacing:0.32em;text-transform:uppercase;color:var(--mute)}
+.nvq h2{font-size:clamp(36px,4.2vw,62px);line-height:1.08}
+.nvq .lede{font-size:19px;line-height:1.75;color:#CFC8DE;max-width:560px}
+.spec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(200,164,90,0.5);border-bottom:1px solid rgba(200,164,90,0.5)}
+.spec div{padding:20px 0;display:flex;flex-direction:column;gap:6px}
+.spec div+div{padding-left:20px;border-left:1px solid rgba(200,164,90,0.3)}
+.spec small{font-size:11px;letter-spacing:0.32em;text-transform:uppercase;color:var(--mute)}
+.spec strong{font-family:'Poiret One',sans-serif;font-weight:400;font-size:clamp(24px,2.2vw,32px);letter-spacing:0.06em;color:var(--gold-lt)}
+.learn{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.learn li{display:flex;gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid rgba(200,164,90,0.25);font-size:17px;line-height:1.5}
+.learn li span{font-size:12px;letter-spacing:0.2em;color:var(--gold)}
+
+/* short courses */
+.courses{display:flex;flex-direction:column;border-bottom:1px solid rgba(184,147,90,0.75)}
+.course{border-top:1px solid rgba(184,147,90,0.75)}
+.course summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:56px minmax(0,1fr) auto auto 40px;align-items:center;gap:12px 32px;padding:26px 0;min-height:44px}
+.course summary::-webkit-details-marker{display:none}
+.course .n{font-size:12px;letter-spacing:0.3em;color:#7A5C1E}
+.course .t{font-family:'Poiret One',sans-serif;font-size:clamp(26px,2.8vw,40px);line-height:1.1;letter-spacing:0.1em;text-transform:uppercase}
+.course .d,.course .p{font-size:12px;letter-spacing:0.3em;text-transform:uppercase;white-space:nowrap}
+.course .p{font-size:18px;letter-spacing:0.06em;font-weight:400;color:#6B4F17}
+.course .x{justify-self:end;position:relative;width:20px;height:20px}
+.course .x::before,.course .x::after{content:"";position:absolute;left:0;top:9px;width:20px;height:1px;background:var(--navy);transition:transform .3s ease}
+.course .x::after{transform:rotate(90deg)}
+.course[open] .x::after{transform:rotate(0)}
+.course .body{display:grid;grid-template-columns:56px minmax(0,1fr) minmax(0,1fr);gap:16px 32px;padding:0 0 36px}
+.course .body p{grid-column:2;font-size:18px;line-height:1.75;color:#4A3F66;max-width:560px}
+.course .body ul{grid-column:3;margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:16px;color:#4A3F66}
+.course .body ul li::before{content:"·  ";color:#B8935A}
+.course .body .btn{grid-column:2;justify-self:start}
+
+/* journey */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid rgba(200,164,90,0.5)}
+.step{padding:32px 28px 8px 0;display:flex;flex-direction:column;gap:16px}
+.step+.step{padding-left:28px;border-left:1px solid rgba(200,164,90,0.3)}
+.step b{font-family:'Poiret One',sans-serif;font-weight:400;font-size:56px;line-height:1;color:var(--gold)}
+.step h3{font-size:24px;line-height:1.2}
+.step p{font-size:17px;line-height:1.7;color:#CFC8DE}
+
+/* models */
+.models{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:620px}
+.models img{width:100%;height:100%;object-fit:cover}
+.models .copy{padding:clamp(56px,6vw,104px) var(--pad);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:26px}
+.models h2{font-size:clamp(34px,3.8vw,56px);line-height:1.1}
+.models p{max-width:460px;font-size:18px;line-height:1.75;color:#4A3F66}
+.offer{align-self:stretch;display:flex;flex-direction:column}
+.offer div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-top:1px solid rgba(184,147,90,0.75);font-size:17px}
+.offer div:last-child{border-bottom:1px solid rgba(184,147,90,0.75)}
+.offer em{font-style:normal;color:#6B4F17;font-weight:400;font-size:12px;letter-spacing:0.3em;text-transform:uppercase}
+
+/* quote */
+.quote{text-align:center;display:flex;flex-direction:column;align-items:center;gap:32px}
+.quote blockquote{margin:0;max-width:980px;font-family:'Poiret One',sans-serif;font-size:clamp(30px,3.8vw,56px);line-height:1.25;letter-spacing:0.04em}
+.quote cite{font-style:normal;font-size:12px;letter-spacing:0.36em;text-transform:uppercase;color:var(--gold)}
+.tbc{display:inline-block;padding:4px 10px;border:1px dashed rgba(200,164,90,0.7);font-family:'Jost',sans-serif;font-size:11px;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold-lt);vertical-align:middle}
+.light .tbc{color:#6B4F17;border-color:#B8935A}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.4fr);gap:40px clamp(40px,6vw,96px)}
+.faq h2{font-size:clamp(34px,3.6vw,52px);line-height:1.1}
+.qa{border-top:1px solid rgba(184,147,90,0.75)}
+.qa:last-child{border-bottom:1px solid rgba(184,147,90,0.75)}
+.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 0;font-size:19px;font-weight:400}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";font-family:'Poiret One',sans-serif;font-size:30px;line-height:1;color:#8F6D28}
+.qa[open] summary::after{content:"–"}
+.qa p{padding:0 0 24px;max-width:620px;font-size:17px;line-height:1.75;color:#4A3F66}
+
+/* enquire */
+.enquire{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px clamp(40px,6vw,96px);align-items:start}
+.enquire .big{font-size:clamp(52px,8vw,124px);line-height:1}
+.enquire .lede{max-width:440px;font-size:18px;line-height:1.75;color:var(--mute)}
+form{display:flex;flex-direction:column;gap:22px}
+label{display:flex;flex-direction:column;gap:10px;font-size:12px;letter-spacing:0.3em;text-transform:uppercase;color:var(--mute)}
+input,select,textarea{font:inherit;font-size:17px;letter-spacing:0;text-transform:none;color:#EDE8DC;background:transparent;border:none;border-bottom:1px solid rgba(200,164,90,0.6);padding:12px 0;border-radius:0}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#C8A45A 50%),linear-gradient(135deg,#C8A45A 50%,transparent 50%);background-position:calc(100% - 14px) 22px,calc(100% - 8px) 22px;background-size:6px 6px;background-repeat:no-repeat}
+select option{color:#0B0717}
+input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--gold-lt)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.sent{display:none;font-size:17px;color:var(--gold-lt)}
+.contact{display:flex;flex-direction:column;gap:6px;font-size:16px;line-height:1.6}
+
+/* footer */
+.foot{padding:28px var(--pad) 36px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 40px;font-size:12px;letter-spacing:0.3em;text-transform:uppercase;color:#CFC8DE;border-top:1px solid rgba(200,164,90,0.6);margin:0 var(--pad);padding-left:0;padding-right:0}
+.foot .l{display:flex;align-items:center;gap:14px}
+.foot .l img{width:40px;height:40px;border-radius:50%;border:1px solid var(--gold)}
+.foot .r{display:flex;flex-wrap:wrap;gap:8px 32px}
+.foot .r a{padding:10px 0}
+
+@media (max-width:960px){
+.hero,.nvq,.models,.faq,.enquire{grid-template-columns:minmax(0,1fr)}
+.nvq figure{position:static}
+.facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.facts div:nth-child(3){padding-left:0;border-left:none}
+.facts div:nth-child(n+3){border-top:1px solid rgba(200,164,90,0.3)}
+.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+.step:nth-child(3){padding-left:0;border-left:none}
+.models img{height:380px}
+}
+@media (max-width:680px){
+.nav .links{gap:4px 24px}
+.routes{grid-template-columns:minmax(0,1fr)}
+.route{padding-right:0}
+.route+.route{padding-left:0;border-left:none;border-top:1px solid rgba(184,147,90,0.75)}
+.spec{grid-template-columns:minmax(0,1fr)}
+.spec div+div{padding-left:0;border-left:none;border-top:1px solid rgba(200,164,90,0.3)}
+.learn{grid-template-columns:minmax(0,1fr)}
+.course summary{grid-template-columns:36px minmax(0,1fr) 24px;gap:6px 16px}
+.course .d,.course .p{grid-column:2;grid-row:2}
+.course .p{justify-self:end;grid-column:2}
+.course .x{grid-column:3;grid-row:1}
+.course .body{grid-template-columns:minmax(0,1fr)}
+.course .body p,.course .body ul,.course .body .btn{grid-column:1}
+.steps{grid-template-columns:minmax(0,1fr)}
+.step+.step{padding-left:0;border-left:none;border-top:1px solid rgba(200,164,90,0.3)}
+.row2{grid-template-columns:minmax(0,1fr)}
+.hero .plate img{height:420px}
+}
+</style>
+</head>
+<body>
+
+<!-- ===================== DARK: NAV + HERO ===================== -->
+<div class="dark">
+<nav class="nav" aria-label="Main">
+<a href="contrast" class="deco" style="font-size:20px;letter-spacing:0.28em;padding:8px 0;">Gents of Brooklyn</a>
+<div class="links">
+<a href="contrast#shops">Barbershops</a>
+<a href="contrast#prices">Prices</a>
+<a href="academy" class="here" aria-current="page">Academy</a>
+<a href="contrast#story">About</a>
+<a href="contrast#shops" class="book">Book now</a>
+</div>
+</nav>
+
+<header class="hero">
+<div style="display:flex;flex-direction:column;gap:36px;padding-bottom:8px;">
+<div class="eyebrow"><span>N° 01</span><i></i><span>The GB Academy</span></div>
+<h1 class="deco">Learn the<br><span>trade</span><br>in Cardiff</h1>
+<p class="lede">Our own barber school, in the heart of Cardiff city centre. From complete beginner to qualified barber in nine weeks, or short courses to sharpen a single skill. Taught on the shop floor by barbers who do it every day.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px;">
+<a href="#enquire" class="btn btn-gold">Enquire now</a>
+<a href="#courses" class="btn btn-line">See the courses</a>
+</div>
+</div>
+<div class="plate">
+<img src="images/gob-consult.jpg" alt="A Gents of Brooklyn barber in shirt and tie talking a client through his cut">
+<span class="vlabel">Plate I · The tutor's chair</span>
+</div>
+</header>
+
+<div class="facts">
+<div><b>25+</b><span>Years in the trade</span></div>
+<div><b>10</b><span>Years teaching barbers</span></div>
+<div><b>9</b><span>Weeks to work-ready</span></div>
+<div><b>5 min</b><span>Walk from Cardiff Central</span></div>
+</div>
+<div style="height:clamp(72px,8vw,120px)"></div>
+</div>
+
+<!-- ===================== LIGHT: TWO ROUTES ===================== -->
+<section class="light sec" aria-labelledby="routes-h">
+<div style="display:flex;flex-direction:column;gap:48px;">
+<div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px 64px;">
+<span class="eyebrow" style="flex:0 0 auto;">N° 02 · Two ways in</span>
+<h2 id="routes-h" class="deco" style="flex:1 1 560px;font-size:clamp(32px,4.4vw,66px);line-height:1.2;letter-spacing:0.04em;text-transform:none;">Pick up the clippers, or <span style="color:#8F6D28;">sit in the chair.</span></h2>
+</div>
+<div class="routes rule">
+<div class="route">
+<span class="num">I · Learn barbering</span>
+<h3 class="deco">Train with us</h3>
+<p>A fast-track NVQ Level 2 for complete beginners, plus short courses for barbers who want a new skill. Small groups, live models, and a seasoned barber at your shoulder.</p>
+<a href="#courses" class="btn btn-ink">View courses</a>
+</div>
+<div class="route">
+<span class="num">II · Be a model</span>
+<h3 class="deco">Get a free cut</h3>
+<p>Our students need real heads to practise on. Sit in for a free haircut or beard trim with a trainee, checked at every step by a tutor.</p>
+<a href="#models" class="btn btn-line">Book a free cut</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===================== DARK: FLAGSHIP NVQ ===================== -->
+<section id="nvq" class="dark sec" aria-labelledby="nvq-h">
+<div class="nvq">
+<figure>
+<img src="images/gob-cut-wide.jpg" alt="A tattooed barber in shirt and tie styling a client's hair on the shop floor">
+<figcaption><span>Plate II</span><span>On the shop floor</span></figcaption>
+</figure>
+<div style="display:flex;flex-direction:column;gap:36px;">
+<div class="eyebrow"><span>N° 03 · The full qualification</span></div>
+<h2 id="nvq-h" class="deco">NVQ Level 2<br>Barbering</h2>
+<p class="lede">Everything a complete beginner needs to become a barber. Nine weeks of hands-on training at our purpose-built academy, ending with a recognised Level 2 qualification when you pass.</p>
+<div class="spec">
+<div><small>Length</small><strong>9 weeks</strong></div>
+<div><small>Level</small><strong>Beginner</strong></div>
+<div><small>Course fee</small><strong>£3,500</strong></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:18px;">
+<span style="font-size:12px;letter-spacing:0.36em;text-transform:uppercase;color:var(--gold);">What you'll learn <span class="tbc">Outline to confirm</span></span>
+<ul class="learn">
+<li><span>01</span>Consultation and client care</li>
+<li><span>02</span>Clipper and scissor-over-comb work</li>
+<li><span>03</span>Fades, tapers and blending</li>
+<li><span>04</span>Classic and modern cuts</li>
+<li><span>05</span>Beard shaping and trimming</li>
+<li><span>06</span>Hot towel shaves</li>
+<li><span>07</span>Health, safety and hygiene</li>
+<li><span>08</span>Working a real shop floor</li>
+</ul>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:14px;">
+<a href="#enquire" class="btn btn-gold" data-course="NVQ Level 2 Barbering">Enquire about the NVQ</a>
+<a href="#faqs" class="btn btn-line">Fees and FAQs</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===================== LIGHT: SHORT COURSES ===================== -->
+<section id="courses" class="light sec" aria-labelledby="courses-h">
+<div style="display:flex;flex-direction:column;gap:48px;">
+<div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 64px;">
+<div style="display:flex;flex-direction:column;gap:24px;">
+<div class="eyebrow"><i></i><span>N° 04 · Short courses</span></div>
+<h2 id="courses-h" class="deco" style="font-size:clamp(34px,3.8vw,56px);line-height:1.1;">Sharpen one skill</h2>
+</div>
+<p style="max-width:440px;font-size:18px;line-height:1.75;color:#4A3F66;">Learn something new or brush up, under the eye of a seasoned professional. Demonstrations, Q&amp;A, then practice on live models in the barbershop.</p>
+</div>
+
+<div class="courses">
+<details class="course" open>
+<summary><span class="n">01</span><span class="t">Fading</span><span class="d">2 days</span><span class="p">£450</span><span class="x" aria-hidden="true"></span></summary>
+<div class="body">
+<p>Fading styles across different hair types and textures. Two days of demonstrations and Q&amp;A, then you cut on live models in the shop.</p>
+<ul><li>Skin, low, mid and high fades</li><li>Blending and clipper control</li><li>Live models in the barbershop</li></ul>
+<a href="#enquire" class="btn btn-ink" data-course="Fading Course">Enquire about Fading</a>
+</div>
+</details>
+<details class="course">
+<summary><span class="n">02</span><span class="t">Afro hair</span><span class="d">1 day</span><span class="p">£250</span><span class="x" aria-hidden="true"></span></summary>
+<div class="body">
+<p>Cutting, managing and finishing afro hair with confidence, from clipper work to freehand shaping and clean, sharp lines.</p>
+<ul><li>Clipper techniques for afro hair</li><li>Freehand shaping</li><li>Clean shaped lines</li></ul>
+<a href="#enquire" class="btn btn-ink" data-course="Afro Hair Course">Enquire about Afro hair</a>
+</div>
+</details>
+<details class="course">
+<summary><span class="n">03</span><span class="t">Shaving</span><span class="d"><span class="tbc">Length tbc</span></span><span class="p">£250</span><span class="x" aria-hidden="true"></span></summary>
+<div class="body">
+<p>The fundamentals of a proper shave, with a hot towel open razor demonstration and guided practice on live models.</p>
+<ul><li>Hot towel open razor shave</li><li>Skin types and contraindications</li><li>Aftercare</li></ul>
+<a href="#enquire" class="btn btn-ink" data-course="Shaving Course">Enquire about Shaving</a>
+</div>
+</details>
+<details class="course">
+<summary><span class="n">04</span><span class="t">Long hair and shape</span><span class="d">5 days</span><span class="p">£950</span><span class="x" aria-hidden="true"></span></summary>
+<div class="body">
+<p>Five days on longer men's styles: cutting, shaping and finishing hair that has length to it, from layered cuts to textured looks.</p>
+<ul><li>Scissor work and layering</li><li>Shape and weight control</li><li>Styling and finishing</li></ul>
+<a href="#enquire" class="btn btn-ink" data-course="Long Hair and Shape Course">Enquire about Long hair</a>
+</div>
+</details>
+</div>
+</div>
+</section>
+
+<!-- ===================== DARK: THE JOURNEY ===================== -->
+<section class="dark sec" aria-labelledby="journey-h" style="display:flex;flex-direction:column;gap:56px;">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:16px 48px;">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:12px 32px;">
+<span style="font-size:12px;letter-spacing:0.36em;text-transform:uppercase;color:var(--gold);">N° 05</span>
+<h2 id="journey-h" class="deco" style="font-size:clamp(34px,4vw,56px);line-height:1.05;">Train with us, work with us</h2>
+</div>
+<span style="font-size:12px;letter-spacing:0.32em;text-transform:uppercase;color:var(--mute);">From first cut to your own chair</span>
+</div>
+<div class="steps">
+<div class="step"><b>01</b><h3 class="deco">Enquire</h3><p>Tell us which course you're after. We'll call you back, show you round the academy and answer your questions.</p></div>
+<div class="step"><b>02</b><h3 class="deco">Train</h3><p>Learn on the shop floor in small groups, cutting real clients from the first weeks with a tutor beside you.</p></div>
+<div class="step"><b>03</b><h3 class="deco">Qualify</h3><p>Pass your assessments and leave with a Level 2 qualification and the skills to work in any barbershop.</p></div>
+<div class="step"><b>04</b><h3 class="deco">Take a chair</h3><p>Many of our own barbers came through the academy. The best students are invited to join the team across our four shops.</p></div>
+</div>
+</section>
+
+<figure class="dark" style="margin:0;">
+<img src="images/gob-floor.jpg" alt="Barbers at work across the shop floor" style="width:100%;height:clamp(280px,34vw,500px);object-fit:cover;filter:brightness(0.78) saturate(0.6) contrast(1.08);">
+<figcaption style="padding:18px var(--pad);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;font-size:12px;letter-spacing:0.32em;text-transform:uppercase;color:var(--mute);"><span>Plate III</span><span>Where our graduates work</span></figcaption>
+</figure>
+
+<!-- ===================== LIGHT: FREE HAIRCUTS ===================== -->
+<section id="models" class="light models" aria-labelledby="models-h">
+<img src="images/gob-city-square.jpg" alt="The navy shopfront at 42 Charles Street, home of the City Centre shop and the GB Academy">
+<div class="copy">
+<div class="eyebrow"><i></i><span>N° 06 · Be a model</span></div>
+<h2 id="models-h" class="deco">A free cut,<br>for a good cause</h2>
+<p>Our trainees learn on real people. Book a free appointment with a student at 42 Charles Street and a tutor will check every stage of your cut. Allow a little longer than a usual visit.</p>
+<div class="offer">
+<div><span>Haircut with a trainee</span><em>Free</em></div>
+<div><span>Beard trim with a trainee</span><em>Free</em></div>
+</div>
+<a href="https://www.fresha.com/a/the-gb-academy-cardiff-42-charles-street-s3nbynf9" class="btn btn-ink">Book a free cut</a>
+</div>
+</section>
+
+<!-- ===================== DARK: STUDENT QUOTE ===================== -->
+<section class="dark sec quote" aria-label="What students say">
+<div class="eyebrow"><i></i><span>N° 07 · From our students</span><i></i></div>
+<blockquote>“Student quote from the current site goes here, in their own words.”</blockquote>
+<cite>Student name · NVQ Level 2 <span class="tbc">Quote to supply</span></cite>
+</section>
+
+<!-- ===================== LIGHT: FAQ ===================== -->
+<section id="faqs" class="light sec" aria-labelledby="faq-h">
+<div class="faq">
+<div style="display:flex;flex-direction:column;gap:24px;">
+<div class="eyebrow"><i></i><span>N° 08 · Questions</span></div>
+<h2 id="faq-h" class="deco">Before you<br>book</h2>
+<p style="max-width:340px;font-size:17px;line-height:1.75;color:#4A3F66;">Anything else, call the academy on <a href="tel:02920001266" style="border-bottom:1px solid #B8935A;">029 2000 1266</a> <span class="tbc">Number to confirm</span></p>
+</div>
+<div>
+<details class="qa" open><summary>Do I need any experience?</summary><p>No. The NVQ Level 2 is built for complete beginners and takes you from never having held clippers to work-ready. Short courses suit people who already cut hair.</p></details>
+<details class="qa"><summary>How long is the NVQ course?</summary><p>Nine weeks. The qualification is awarded at the end when you pass your assessments.</p></details>
+<details class="qa"><summary>Where is the academy?</summary><p>At 42 Charles Street in Cardiff city centre, about five minutes' walk from Cardiff Central station.</p></details>
+<details class="qa"><summary>Can I pay in instalments?</summary><p><span class="tbc">Answer to confirm with the academy</span></p></details>
+<details class="qa"><summary>Do I need my own kit?</summary><p><span class="tbc">Answer to confirm with the academy</span></p></details>
+<details class="qa"><summary>Will I get a job at the end?</summary><p>We can't promise a job, but many of our barbers trained with us, and we always look at our own graduates first when we're hiring.</p></details>
+</div>
+</div>
+</section>
+
+<!-- ===================== DARK: ENQUIRE + FOOTER ===================== -->
+<section id="enquire" class="dark sec" aria-labelledby="enq-h">
+<div class="enquire">
+<div style="display:flex;flex-direction:column;gap:28px;">
+<div class="eyebrow"><i></i><span>Start here</span></div>
+<h2 id="enq-h" class="deco big">Enquire</h2>
+<p class="lede">Leave your details and the course you're interested in. We'll call you back to talk it through and arrange a visit.</p>
+<div class="contact">
+<span class="deco" style="font-size:22px;letter-spacing:0.14em;">The GB Academy</span>
+<span>42 Charles St, Cardiff CF10 2GE</span>
+<a href="tel:02920001266" style="padding:6px 0;">029 2000 1266</a>
+</div>
+</div>
+<form id="enq-form" novalidate>
+<div class="row2">
+<label>Name<input name="name" autocomplete="name" required></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+</div>
+<label>Email<input name="email" type="email" autocomplete="email" required></label>
+<label>Course
+<select name="course" id="course-select">
+<option>NVQ Level 2 Barbering</option>
+<option>Fading Course</option>
+<option>Afro Hair Course</option>
+<option>Shaving Course</option>
+<option>Long Hair and Shape Course</option>
+<option>Not sure yet</option>
+</select></label>
+<label>Anything we should know?<textarea name="msg" rows="3"></textarea></label>
+<div><button type="submit" class="btn btn-gold" style="border:none;cursor:pointer;font-family:inherit;">Send enquiry</button></div>
+<p class="sent" role="status" id="enq-sent">Design preview only: this form doesn't send yet.</p>
+</form>
+</div>
+</section>
+
+<footer class="dark" style="padding-bottom:8px;">
+<div class="foot">
+<span class="l"><img src="images/gob-logo.png" alt=""><span>Gents of Brooklyn · The GB Academy</span></span>
+<span class="r"><a href="contrast#shops">Barbershops</a><a href="#courses">Courses</a><a href="#models">Free haircuts</a><a href="#faqs">FAQs</a></span>
+</div>
+</footer>
+
+<script>
+(function(){
+var sel=document.getElementById('course-select');
+[].forEach.call(document.querySelectorAll('[data-course]'),function(a){a.addEventListener('click',function(){var c=a.getAttribute('data-course');for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===c){sel.selectedIndex=i;}}});});
+var f=document.getElementById('enq-form');f.addEventListener('submit',function(e){e.preventDefault();document.getElementById('enq-sent').style.display='block';});
+})();
+</script>
+<script src="notes/notes.js?v=2" defer></script>
+</body>
+</html>
