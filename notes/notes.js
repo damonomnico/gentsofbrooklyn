@@ -25,7 +25,16 @@ var PAGES = {
   'combined.html': 'Combined homepage',
   'combined-navy.html': 'Combined homepage, navy',
   'academy.html': 'Academy page',
-  'academy-combined.html': 'Academy page, combined style'
+  'academy-combined.html': 'Academy page, combined style',
+  'navy.html': 'Deep navy site, homepage',
+  'navy-academy.html': 'Deep navy site, Academy',
+  'navy-city-centre.html': 'Deep navy site, City Centre',
+  'navy-cathays.html': 'Deep navy site, Cathays',
+  'navy-penarth.html': 'Deep navy site, Penarth',
+  'navy-david-lloyd.html': 'Deep navy site, David Lloyd',
+  'navy-services.html': 'Deep navy site, services',
+  'navy-about.html': 'Deep navy site, about',
+  'navy-contact.html': 'Deep navy site, contact'
 };
 var PAGE_ORDER = Object.keys(PAGES);
 function pageUrl(pg) { return pg === 'index.html' ? './' : pg.replace(/\.html$/, ''); }
