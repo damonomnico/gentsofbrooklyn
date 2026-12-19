@@ -3,7 +3,7 @@ DirectoryIndex index.html index.php
 # Review pages change often. Each is also served at an address without ".html",
 # which this server lets us mark as "always check for a new copy".
 RewriteEngine On
-RewriteRule ^(dark|contrast|light|modern-classic|contemporary|gallery|academy|combined|combined-navy|academy-combined|navy|navy-academy|navy-city-centre|navy-cathays|navy-penarth|navy-david-lloyd|navy-services|navy-about|navy-contact)/?$ $1.html [L]
+RewriteRule ^(dark|contrast|light|modern-classic|contemporary|gallery|academy|combined|combined-navy|academy-combined|navy|navy-academy|navy-city-centre|navy-cathays|navy-penarth|navy-david-lloyd|navy-services|navy-about|navy-contact|navy-guide|navy-service-guide|navy-local)/?$ $1.html [L]
 
 <IfModule mod_headers.c>
 <FilesMatch "\.html$">

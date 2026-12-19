@@ -34,7 +34,10 @@ var PAGES = {
   'navy-david-lloyd.html': 'Deep navy site, David Lloyd',
   'navy-services.html': 'Deep navy site, services',
   'navy-about.html': 'Deep navy site, about',
-  'navy-contact.html': 'Deep navy site, contact'
+  'navy-contact.html': 'Deep navy site, contact',
+  'navy-guide.html': 'Long-form SEO layout 1, article guide',
+  'navy-service-guide.html': 'Long-form SEO layout 2, service page',
+  'navy-local.html': 'Long-form SEO layout 3, local area page'
 };
 var PAGE_ORDER = Object.keys(PAGES);
 function pageUrl(pg) { return pg === 'index.html' ? './' : pg.replace(/\.html$/, ''); }
